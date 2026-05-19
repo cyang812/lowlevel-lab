@@ -1,0 +1,16 @@
+#!/bin/sh
+# aarch64-elf-ld wrapper for lowlevel-lab.
+#
+# Modern GNU ld (binutils >= 2.40) rejects -nostartfiles and -nostdlib as
+# ambiguous. They are GCC frontend flags, not ld flags. bzt's raspi3-tutorial
+# Makefiles pass them anyway, so we strip them here.
+#
+# Install: ln this file into ~/.local/bin/aarch64-elf-ld and chmod +x.
+args=""
+for a in "$@"; do
+  case "$a" in
+    -nostartfiles|-nostdlib) ;;
+    *) args="$args \"$a\"" ;;
+  esac
+done
+eval exec /usr/bin/aarch64-linux-gnu-ld $args
