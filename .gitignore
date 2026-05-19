@@ -1,0 +1,48 @@
+# lowlevel-lab — .gitignore
+
+# Build artifacts
+build/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+
+# Disk / firmware images we shouldn't commit
+*.img
+*.iso
+*.vhd
+*.vhdx
+*.qcow2
+*.vmdk
+
+# UEFI / EDK2 build trees
+Build/
+Conf/.cache/
+
+# Zephyr / west workspace
+.west/
+zephyr/
+modules/
+bootloader/
+
+# Kernel build leftovers
+vmlinux
+bzImage
+zImage
+System.map
+.config
+.config.old
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
