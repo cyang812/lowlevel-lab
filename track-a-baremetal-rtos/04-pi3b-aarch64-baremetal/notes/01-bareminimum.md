@@ -127,7 +127,7 @@ bytes at any 4-byte-aligned address and the loop still works locally.
 Built in WSL Ubuntu with `aarch64-linux-gnu-gcc`:
 
 ```bash
-cd /mnt/d/github/Tinkering/lowlevel-lab/track-a-baremetal-rtos/04-pi3b-aarch64-baremetal
+cd /mnt/d/github/lowlevel-lab/track-a-baremetal-rtos/04-pi3b-aarch64-baremetal
 tools/build-lesson.sh 01_bareminimum
 # verified _start at 0x80000:
 aarch64-elf-objdump -d tutorial/01_bareminimum/kernel8.elf

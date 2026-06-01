@@ -1,0 +1,3 @@
+[submodule "track-a-baremetal-rtos/04-pi3b-aarch64-baremetal/tutorial"]
+	path = track-a-baremetal-rtos/04-pi3b-aarch64-baremetal/tutorial
+	url = https://github.com/bztsrc/raspi3-tutorial.git
